@@ -1,0 +1,52 @@
+onset	duration	trial_type	value
+0.158	0.212	boundary	EEG packet loss: 106 samples lost
+0.368	0.012	boundary	EEG packet loss: 6 samples lost
+0.42	0.012	boundary	EEG packet loss: 6 samples lost
+0.736	0.236	boundary	EEG packet loss: 118 samples lost
+1.05	0.102	boundary	EEG packet loss: 51 samples lost
+1.156	0.006	boundary	EEG packet loss: 3 samples lost
+1.366	0.1	boundary	EEG packet loss: 50 samples lost
+1.41	0.0	standard	27
+1.47	0.082	boundary	EEG packet loss: 41 samples lost
+4.016	0.0	standard	28
+7.142	0.0	standard	29
+10.21	0.0	standard	30
+13.334	0.0	standard	31
+16.39	0.0	standard	32
+19.566	0.0	standard	33
+22.514	0.0	standard	34
+25.444	0.0	standard	35
+28.486	0.0	standard	36
+31.644	0.0	standard	37
+34.996	0.0	standard	38
+37.826	0.0	standard	39
+40.906	0.0	target	40
+44.016	0.0	standard	41
+46.888	0.0	standard	42
+50.022	0.0	target	43
+52.944	0.0	standard	44
+55.832	0.0	standard	45
+58.914	0.0	target	46
+61.6	0.0	standard	47
+64.694	0.0	standard	48
+67.568	0.0	standard	49
+70.576	0.0	target	50
+73.762	0.0	standard	51
+76.72	0.0	standard	52
+79.92	0.0	target	53
+82.986	0.0	standard	54
+86.066	0.0	standard	55
+88.876	0.0	target	56
+91.904	0.0	standard	57
+94.758	0.0	standard	58
+97.674	0.0	standard	59
+100.604	0.0	target	60
+103.388	0.0	standard	61
+106.464	0.0	standard	62
+109.444	0.0	target	63
+112.328	0.0	standard	64
+115.108	0.0	standard	65
+118.018	0.0	standard	66
+120.802	0.0	standard	67
+123.78	0.0	standard	68
+126.644	0.0	standard	69

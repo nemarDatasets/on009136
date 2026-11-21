@@ -1,0 +1,17 @@
+{
+  "Name": "ERP-preserving cleaned EEG of the movement segments",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "clean_paper_versions.m",
+      "Version": "MATLAB R2024a, EEGLAB 2025.1.0"
+    },
+    {
+      "Name": "make_clean_erp.py"
+    }
+  ],
+  "DatasetLinks": {
+    "raw": "../../"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "TaskName": "walkstraight",
+  "TaskDescription": "Straight walking: back and forth along a straight path across an enclosed room, turning around at each end.",
+  "Instructions": "Each movement block: 30 s standing still (acq-slowrest or acq-fastrest), then 3 min of continuous movement (acq-slowmove or acq-fastmove), then 30 s standing still. Speed was self-paced: participants were asked to make the slow and the fast condition as different as they could. An auditory oddball task ran throughout (clench the right fist after a target tone, the left fist after a standard tone).",
+  "SamplingFrequency": 500,
+  "EEGReference": "A1: left earclip",
+  "EEGGround": "A1 earclip",
+  "EEGPlacementScheme": "10-20",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "CGX amplifier": {
+      "Bandwidth": "0-131 Hz"
+    }
+  },
+  "Manufacturer": "Cognionics (CGX)",
+  "ManufacturersModelName": "CGX Quick-20r",
+  "EEGChannelCount": 20,
+  "MiscChannelCount": 4,
+  "RecordingDuration": 36.29,
+  "RecordingType": "continuous",
+  "Source": {
+    "EEGFile": [
+      "sourcedata/sub-08/eeg/Sub08_movement0_speed1.xdf"
+    ],
+    "EEGFirstSample": 9004,
+    "EEGLastSample": 27148
+  }
+}

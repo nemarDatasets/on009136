@@ -1,0 +1,35 @@
+name	type	units	description
+AF7	EEG	uV	n/a
+Fpz	EEG	uV	n/a
+F7	EEG	uV	n/a
+Fz	EEG	uV	n/a
+T7	EEG	uV	n/a
+FC6	EEG	uV	n/a
+Fp1	EEG	uV	n/a
+F4	EEG	uV	n/a
+C4	EEG	uV	n/a
+Oz	EEG	uV	n/a
+CP6	EEG	uV	n/a
+Cz	EEG	uV	n/a
+PO8	EEG	uV	n/a
+CP5	EEG	uV	n/a
+O2	EEG	uV	n/a
+O1	EEG	uV	n/a
+P3	EEG	uV	n/a
+P4	EEG	uV	n/a
+P7	EEG	uV	n/a
+P8	EEG	uV	n/a
+Pz	EEG	uV	n/a
+PO7	EEG	uV	n/a
+T8	EEG	uV	n/a
+C3	EEG	uV	n/a
+Fp2	EEG	uV	n/a
+F3	EEG	uV	n/a
+F8	EEG	uV	n/a
+FC5	EEG	uV	n/a
+AF8	EEG	uV	n/a
+A2	EEG	uV	n/a
+ACC1	MISC	ug	headset accelerometer, axis pointing up
+ACC2	MISC	ug	headset accelerometer, axis pointing forward
+ACC3	MISC	ug	headset accelerometer, axis pointing left
+PacketCounter	MISC	n/a	packet counter of the amplifier

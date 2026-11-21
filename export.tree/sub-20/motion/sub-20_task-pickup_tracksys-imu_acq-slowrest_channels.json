@@ -1,0 +1,11 @@
+{
+  "reference_frame": {
+    "Levels": {
+      "local": {
+        "SpatialAxes": "RAS",
+        "RotationRule": "right-hand",
+        "Description": "The frame moves with the head. The tilt of this segment from gravity is Quality.IMUTiltFromGravityDeg in the _motion.json."
+      }
+    }
+  }
+}

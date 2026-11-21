@@ -1,0 +1,68 @@
+{
+  "TaskName": "walkcurved",
+  "TrackingSystemName": "rabboni head IMU",
+  "Manufacturer": "Sipp",
+  "ManufacturersModelName": "rabboni six-axis sensor (InvenSense ICM-20689)",
+  "SamplingFrequency": 50,
+  "SamplingFrequencyEffective": 49.647537,
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 187.502,
+  "MotionChannelCount": 7,
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "LATENCYChannelCount": 1,
+  "TrackedPointsCount": 1,
+  "MissingValues": "n/a",
+  "SoftwareFilters": "n/a",
+  "ACCELRange": "+/-2 g",
+  "GYRORange": "+/-1000 deg/s",
+  "GYROScaleNote": "The gyroscope values are about 3.7 to 4.1 times the true angular velocity in deg/s.",
+  "DeviceConfiguration": {
+    "Sub10_movement1_speed1.txt": {
+      "Gyro Cal": "YES",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    }
+  },
+  "Source": {
+    "IMUFile": [
+      "sourcedata/sub-10/motion/Sub10_movement1_speed1.txt"
+    ],
+    "IMURows": [
+      [
+        "Sub10_movement1_speed1.txt",
+        1839,
+        7971
+      ],
+      [
+        "Sub10_movement1_speed1.txt",
+        8576,
+        11751
+      ]
+    ],
+    "EEGFile": [
+      "sourcedata/sub-10/eeg/Sub10_movement1_speed1.xdf"
+    ],
+    "EEGFirstSample": 18451,
+    "EEGLastSample": 118282,
+    "RowNumbers": "1-based indices of the data rows of the IMU file"
+  },
+  "Correction": {
+    "Type": "drift",
+    "ShiftStartSamples": 0,
+    "ShiftEndSamples": 2,
+    "ShiftMinSamples": 0,
+    "ShiftMaxSamples": 2
+  },
+  "Quality": {
+    "RhoWithHeadsetAccelerometer": 0.9767,
+    "IMUUsable": "yes",
+    "MeasuredMovementRate": {
+      "Value": 102.3,
+      "Unit": "steps per minute",
+      "IntensityAccelG": 0.1855
+    },
+    "IMUTiltFromGravityDeg": 16.2167,
+    "GyroClippedSamples": 0
+  }
+}
