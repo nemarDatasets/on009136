@@ -1,0 +1,56 @@
+{
+  "TaskName": "walkstraight",
+  "TrackingSystemName": "rabboni head IMU",
+  "Manufacturer": "Sipp",
+  "ManufacturersModelName": "rabboni six-axis sensor (InvenSense ICM-20689)",
+  "SamplingFrequency": 50,
+  "SamplingFrequencyEffective": 49.647537,
+  "RecordingType": "continuous",
+  "RecordingDuration": 183.997,
+  "MotionChannelCount": 7,
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "LATENCYChannelCount": 1,
+  "TrackedPointsCount": 1,
+  "MissingValues": "n/a",
+  "SoftwareFilters": "n/a",
+  "ACCELRange": "+/-2 g",
+  "GYRORange": "+/-1000 deg/s",
+  "GYROScaleNote": "The gyroscope values are about 3.7 to 4.1 times the true angular velocity in deg/s.",
+  "DeviceConfiguration": {
+    "Sub09_movement0_speed1.txt": {
+      "Gyro Cal": "YES",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    }
+  },
+  "Source": {
+    "IMUFile": [
+      "sourcedata/sub-09/motion/Sub09_movement0_speed1.txt"
+    ],
+    "IMURows": [
+      [
+        "Sub09_movement0_speed1.txt",
+        2906,
+        12040
+      ]
+    ],
+    "EEGFile": [
+      "sourcedata/sub-09/eeg/Sub09_movement0_speed1.xdf"
+    ],
+    "EEGFirstSample": 30177,
+    "EEGLastSample": 122159,
+    "RowNumbers": "1-based indices of the data rows of the IMU file"
+  },
+  "Quality": {
+    "RhoWithHeadsetAccelerometer": 0.9776,
+    "IMUUsable": "yes",
+    "MeasuredMovementRate": {
+      "Value": 4.27,
+      "Unit": "s per one-way crossing",
+      "IntensityAccelG": 0.3202
+    },
+    "IMUTiltFromGravityDeg": 4.3268,
+    "GyroClippedSamples": 41
+  }
+}

@@ -1,0 +1,21 @@
+participant_id	age	baseline_posture	eeg_channels	eeg_30_channel_recordings	eeg_device
+sub-01	21	stand	20	0	CGX Quick-20r
+sub-02	24	stand	20	0	CGX Quick-20r
+sub-03	23	sit	20	0	CGX Quick-20r
+sub-04	24	sit	20/30	21	CGX Quick-20r; CGX Quick-32r
+sub-05	20	sit	20/30	1	CGX Quick-20r; CGX Quick-32r
+sub-06	29	sit	20	0	CGX Quick-20r
+sub-07	24	sit	20	0	CGX Quick-20r
+sub-08	23	sit	20	0	CGX Quick-20r
+sub-09	23	sit	20	0	CGX Quick-20r
+sub-10	23	sit	20	0	CGX Quick-20r
+sub-11	26	sit	20	0	CGX Quick-20r
+sub-12	23	sit	20	0	CGX Quick-20r
+sub-13	21	sit	20	0	CGX Quick-20r
+sub-14	24	sit	20	0	CGX Quick-20r
+sub-15	27	sit	20	0	CGX Quick-20r
+sub-16	24	sit	20	0	CGX Quick-20r
+sub-17	21	sit	20	0	CGX Quick-20r
+sub-18	23	sit	20	0	CGX Quick-20r
+sub-19	27	sit	20	0	CGX Quick-20r
+sub-20	22	sit	20	0	CGX Quick-20r

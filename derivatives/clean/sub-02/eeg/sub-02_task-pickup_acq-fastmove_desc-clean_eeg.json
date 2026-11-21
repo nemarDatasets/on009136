@@ -1,0 +1,27 @@
+{
+  "TaskName": "pickup",
+  "SamplingFrequency": 500,
+  "EEGReference": "A1",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "ERP-preserving cleaning": {
+      "Description": "See README."
+    }
+  },
+  "EEGChannelCount": 20,
+  "RecordingDuration": 89.962,
+  "RecordingType": "continuous",
+  "Sources": [
+    "bids:raw:sub-02/eeg/sub-02_task-pickup_acq-fastmove_eeg.eeg"
+  ],
+  "ASRCalibration": {
+    "File": "bids:raw:sub-02/eeg/sub-02_task-rest_acq-stand_eeg.eeg",
+    "Reason": "baseline (Rest < 20 s or transition)",
+    "Seconds": 297.994,
+    "Cutoff": 30
+  },
+  "MotionRegression": {
+    "Signals": "headset accelerometer ACC1-3 and head IMU accelerometer and gyroscope",
+    "CalibrationSignals": "headset accelerometer ACC1-3 and head IMU accelerometer and gyroscope"
+  }
+}

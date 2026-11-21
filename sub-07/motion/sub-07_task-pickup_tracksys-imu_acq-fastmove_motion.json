@@ -1,0 +1,73 @@
+{
+  "TaskName": "pickup",
+  "TrackingSystemName": "rabboni head IMU",
+  "Manufacturer": "Sipp",
+  "ManufacturersModelName": "rabboni six-axis sensor (InvenSense ICM-20689)",
+  "SamplingFrequency": 50,
+  "SamplingFrequencyEffective": 49.647537,
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 181.721,
+  "MotionChannelCount": 7,
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "LATENCYChannelCount": 1,
+  "TrackedPointsCount": 1,
+  "MissingValues": "n/a",
+  "SoftwareFilters": "n/a",
+  "ACCELRange": "+/-2 g",
+  "GYRORange": "+/-1000 deg/s",
+  "GYROScaleNote": "The gyroscope values are about 3.7 to 4.1 times the true angular velocity in deg/s.",
+  "DeviceConfiguration": {
+    "Sub07_movement4_speed1_part1.txt": {
+      "Gyro Cal": "NO",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    },
+    "Sub07_movement4_speed1_part2.txt": {
+      "Gyro Cal": "NO",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    }
+  },
+  "Source": {
+    "IMUFile": [
+      "sourcedata/sub-07/motion/Sub07_movement4_speed1_part1.txt",
+      "sourcedata/sub-07/motion/Sub07_movement4_speed1_part2.txt"
+    ],
+    "IMURows": [
+      [
+        "Sub07_movement4_speed1_part1.txt",
+        2109,
+        6539
+      ],
+      [
+        "Sub07_movement4_speed1_part2.txt",
+        348,
+        1385
+      ],
+      [
+        "Sub07_movement4_speed1_part2.txt",
+        2630,
+        6182
+      ]
+    ],
+    "EEGFile": [
+      "sourcedata/sub-07/eeg/Sub07_movement4_speed1_part1.xdf",
+      "sourcedata/sub-07/eeg/Sub07_movement4_speed1_part2.xdf"
+    ],
+    "EEGFirstSample": 21878,
+    "EEGLastSample": 62611,
+    "RowNumbers": "1-based indices of the data rows of the IMU file"
+  },
+  "Quality": {
+    "RhoWithHeadsetAccelerometer": 0.9988,
+    "IMUUsable": "yes",
+    "MeasuredMovementRate": {
+      "Value": 26.1,
+      "Unit": "pick-ups per minute",
+      "IntensityAccelG": 0.7036
+    },
+    "IMUTiltFromGravityDeg": 18.9024,
+    "GyroClippedSamples": 7
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "TaskName": "rest",
+  "TaskDescription": "Baseline: the participant stayed still.",
+  "Instructions": "An auditory oddball task ran throughout (clench the right fist after a target tone, the left fist after a standard tone).",
+  "SamplingFrequency": 500,
+  "EEGReference": "A1: left earclip",
+  "EEGGround": "A1 earclip",
+  "EEGPlacementScheme": "10-20",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "CGX amplifier": {
+      "Bandwidth": "0-131 Hz"
+    }
+  },
+  "Manufacturer": "Cognionics (CGX)",
+  "ManufacturersModelName": "CGX Quick-20r",
+  "EEGChannelCount": 20,
+  "MiscChannelCount": 4,
+  "RecordingDuration": 303.736,
+  "RecordingType": "continuous",
+  "Source": {
+    "EEGFile": [
+      "sourcedata/sub-12/eeg/Sub12_all.xdf"
+    ],
+    "EEGFirstSample": 13306,
+    "EEGLastSample": 165173
+  }
+}
