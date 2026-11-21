@@ -1,8 +1,0 @@
-name	component	type	tracked_point	units	placement	reference_frame	description
-accX	x	ACCEL	head	g	EEG cap on top of the head	local	n/a
-accY	y	ACCEL	head	g	EEG cap on top of the head	local	n/a
-accZ	z	ACCEL	head	g	EEG cap on top of the head	local	n/a
-gyroX	x	GYRO	head	deg/s	EEG cap on top of the head	local	n/a
-gyroY	y	GYRO	head	deg/s	EEG cap on top of the head	local	n/a
-gyroZ	z	GYRO	head	deg/s	EEG cap on top of the head	local	n/a
-latency	n/a	LATENCY	n/a	s	n/a	n/a	time from the first EEG sample of the segment

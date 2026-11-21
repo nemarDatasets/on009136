@@ -1,3 +1,0 @@
-Raw EEG as tab-separated text
-
-The raw EEG of each segment (sub-XX/eeg/*_eeg.eeg) as tab-separated text. The first column, latency_s, is the time from the first sample of the segment in seconds; the other columns are the channels of the segment, in the units given in its _channels.tsv.
