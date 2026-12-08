@@ -1,0 +1,5 @@
+ERP-preserving cleaned EEG of the movement segments
+
+Each file was cleaned in three steps: a 0.5 Hz high-pass filter and band-stop filters at 60, 120, 180 and 240 Hz; a regression of each EEG channel on the head motion; artifact subspace reconstruction (ASR). The method is described in the paper named in the README at the root of the dataset.
+
+In the _eeg.json of each file, ASRCalibration gives the data used to calibrate ASR, and MotionRegression gives the motion signals of the regression for the movement segment (Signals) and for the calibration data (CalibrationSignals).

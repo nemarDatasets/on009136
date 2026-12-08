@@ -1,0 +1,59 @@
+{
+  "TaskName": "stairs",
+  "TrackingSystemName": "rabboni head IMU",
+  "Manufacturer": "Sipp",
+  "ManufacturersModelName": "rabboni six-axis sensor (InvenSense ICM-20689)",
+  "SamplingFrequency": 50,
+  "SamplingFrequencyEffective": 49.647537,
+  "RecordingType": "continuous",
+  "RecordingDuration": 180.714,
+  "MotionChannelCount": 7,
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "LATENCYChannelCount": 1,
+  "TrackedPointsCount": 1,
+  "MissingValues": "n/a",
+  "SoftwareFilters": "n/a",
+  "ACCELRange": "+/-2 g",
+  "GYRORange": "+/-1000 deg/s",
+  "GYROScaleNote": "The gyroscope values are about 3.7 to 4.1 times the true angular velocity in deg/s.",
+  "DeviceConfiguration": {
+    "Sub16_movement5_speed1.txt": {
+      "Gyro Cal": "YES",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    }
+  },
+  "Source": {
+    "IMUFile": [
+      "sourcedata/sub-16/motion/Sub16_movement5_speed1.txt"
+    ],
+    "IMURows": [
+      [
+        "Sub16_movement5_speed1.txt",
+        2383,
+        11354
+      ]
+    ],
+    "EEGFile": [
+      "sourcedata/sub-16/eeg/Sub16_movement5_speed1.xdf"
+    ],
+    "EEGFirstSample": 24538,
+    "EEGLastSample": 114876,
+    "RowNumbers": "1-based indices of the data rows of the IMU file"
+  },
+  "Correction": {
+    "Type": "offset",
+    "Direction": "later",
+    "ShiftSamples": 1
+  },
+  "Quality": {
+    "RhoWithHeadsetAccelerometer": 0.9759,
+    "IMUUsable": "yes",
+    "MeasuredMovementRate": {
+      "IntensityAccelG": 0.3829
+    },
+    "IMUTiltFromGravityDeg": 23.0328,
+    "GyroClippedSamples": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "TaskName": "walkstraight",
+  "SamplingFrequency": 500,
+  "EEGReference": "A1",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "ERP-preserving cleaning": {
+      "Description": "See README."
+    }
+  },
+  "EEGChannelCount": 20,
+  "RecordingDuration": 165.702,
+  "RecordingType": "continuous",
+  "Sources": [
+    "bids:raw:sub-13/eeg/sub-13_task-walkstraight_acq-fastmove_eeg.eeg"
+  ],
+  "ASRCalibration": {
+    "File": "bids:raw:sub-13/eeg/sub-13_task-walkstraight_acq-fastrest_eeg.eeg",
+    "Reason": "Rest of this condition",
+    "Seconds": 35.944,
+    "Cutoff": 30
+  },
+  "MotionRegression": {
+    "Signals": "headset accelerometer ACC1-3 and head IMU accelerometer and gyroscope",
+    "CalibrationSignals": "headset accelerometer ACC1-3 and head IMU accelerometer and gyroscope"
+  }
+}
