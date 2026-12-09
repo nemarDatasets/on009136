@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on009136",
+  "source": "openneuro",
+  "source_id": "ds009136",
   "title": "Real-World Multiactivity EEG-IMU Dataset for Motion Artifact Removal and Classification Research",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Xusheng Zhu": {},
     "HsinYu Shih": {},
@@ -12,66 +12,23 @@
     "Ying Choon Wu": {},
     "Tzyy-Ping Jung": {}
   },
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009136.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on009136",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on009136",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsIdenticalTo"
     }
   ],
-  "resource_type_general": "Dataset",
-  "modalities": [
+  "pipeline_stage": "seeded",
+  "bids_version": "1.10.0",
+  "recording_modality": [
     "eeg",
     "motion"
   ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "19.79 GB (3645 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".txt",
-    ".vhdr",
-    ".vmrk",
-    ".xdf"
-  ],
-  "description": "A real-world EEG and inertial measurement unit (IMU) dataset recorded from 20 participants performing a sitting or standing baseline and six movement tasks: straight walking, curved walking, head shaking, head nodding, picking up an object, and stair climbing and descending. Each task was performed at slow and fast speeds during an auditory oddball task. The dataset is intended for research on motion artifact removal and activity classification in mobile EEG.",
-  "methods_description": "EEG was recorded with a dry-electrode headset with a built-in accelerometer, and head motion was recorded with a separate six-axis IMU. Participants performed movement tasks at slow and fast speeds while completing an auditory oddball task. Data are provided in BIDS format as BrainVision EEG files and motion files, with original XDF and IMU text recordings in sourcedata and cleaned EEG in derivatives.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "IMU"
-    },
-    {
-      "term": "motion artifact removal"
-    },
-    {
-      "term": "mobile EEG"
-    },
-    {
-      "term": "dry electrodes"
-    },
-    {
-      "term": "activity classification"
-    },
-    {
-      "term": "auditory oddball"
-    }
-  ],
-  "source_hash": "8d7b81f9ec1d899afe0ef61afbb7fbf092c0af1d7d7d0fbfd71595085b3eab04"
+  "datatypes": [
+    "eeg",
+    "motion"
+  ]
 }
