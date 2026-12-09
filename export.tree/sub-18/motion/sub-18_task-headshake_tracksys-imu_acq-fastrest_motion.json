@@ -1,0 +1,56 @@
+{
+  "TaskName": "headshake",
+  "TrackingSystemName": "rabboni head IMU",
+  "Manufacturer": "Sipp",
+  "ManufacturersModelName": "rabboni six-axis sensor (InvenSense ICM-20689)",
+  "SamplingFrequency": 50,
+  "SamplingFrequencyEffective": 49.647537,
+  "RecordingType": "continuous",
+  "RecordingDuration": 48.985,
+  "MotionChannelCount": 7,
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "LATENCYChannelCount": 1,
+  "TrackedPointsCount": 1,
+  "MissingValues": "n/a",
+  "SoftwareFilters": "n/a",
+  "ACCELRange": "+/-2 g",
+  "GYRORange": "+/-1000 deg/s",
+  "GYROScaleNote": "The gyroscope values are about 3.7 to 4.1 times the true angular velocity in deg/s.",
+  "DeviceConfiguration": {
+    "Sub18_movement2_speed1.txt": {
+      "Gyro Cal": "NO",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    }
+  },
+  "Source": {
+    "IMUFile": [
+      "sourcedata/sub-18/motion/Sub18_movement2_speed1.txt"
+    ],
+    "IMURows": [
+      [
+        "Sub18_movement2_speed1.txt",
+        554,
+        2985
+      ]
+    ],
+    "EEGFile": [
+      "sourcedata/sub-18/eeg/Sub18_movement2_speed1.xdf"
+    ],
+    "EEGFirstSample": 7188,
+    "EEGLastSample": 31672,
+    "RowNumbers": "1-based indices of the data rows of the IMU file"
+  },
+  "Correction": {
+    "Type": "offset",
+    "Direction": "later",
+    "ShiftSamples": 1
+  },
+  "Quality": {
+    "RhoWithHeadsetAccelerometer": 0.6877,
+    "IMUUsable": "yes",
+    "IMUTiltFromGravityDeg": 7.9838,
+    "GyroClippedSamples": 0
+  }
+}

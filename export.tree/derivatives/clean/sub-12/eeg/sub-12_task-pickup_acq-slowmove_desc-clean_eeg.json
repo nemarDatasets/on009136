@@ -1,0 +1,27 @@
+{
+  "TaskName": "pickup",
+  "SamplingFrequency": 500,
+  "EEGReference": "A1",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "ERP-preserving cleaning": {
+      "Description": "See README."
+    }
+  },
+  "EEGChannelCount": 20,
+  "RecordingDuration": 186.568,
+  "RecordingType": "continuous",
+  "Sources": [
+    "bids:raw:sub-12/eeg/sub-12_task-pickup_acq-slowmove_eeg.eeg"
+  ],
+  "ASRCalibration": {
+    "File": "bids:raw:sub-12/eeg/sub-12_task-pickup_acq-slowrest_eeg.eeg",
+    "Reason": "Rest of this condition",
+    "Seconds": 35.338,
+    "Cutoff": 30
+  },
+  "MotionRegression": {
+    "Signals": "headset accelerometer ACC1-3 and head IMU accelerometer and gyroscope",
+    "CalibrationSignals": "headset accelerometer ACC1-3 and head IMU accelerometer and gyroscope"
+  }
+}

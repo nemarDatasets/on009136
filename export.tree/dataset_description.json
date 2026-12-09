@@ -1,0 +1,19 @@
+{
+    "Name": "Real-World Multiactivity EEG-IMU Dataset for Motion Artifact Removal and Classification Research",
+    "BIDSVersion": "1.10.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Xusheng Zhu",
+        "HsinYu Shih",
+        "ChiaEn Lu",
+        "Muqing Jian",
+        "Ying Choon Wu",
+        "Tzyy-Ping Jung"
+    ],
+    "HowToAcknowledge": "Please cite the paper named in the README and this dataset.",
+    "ReferencesAndLinks": [
+        "https://github.com/XushengZhu-ROOT/IMU_EEG_Dataset_code"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds009136.v1.0.0"
+}

@@ -1,0 +1,6 @@
+sub	cond	seg	bids_file	imu_usable	anomaly
+Sub11	movement3_speed0	Move	n/a	no	IMU file recorded at 10 Hz instead of 50 Hz
+Sub11	movement3_speed0	Rest	n/a	no	IMU file recorded at 10 Hz instead of 50 Hz
+Sub11	movement3_speed1	Rest	sub-11/motion/sub-11_task-headnod_tracksys-imu_acq-fastrest_motion.tsv	no	segment too quiet to confirm the IMU timing
+Sub19	movement2_speed0	Move	sub-19/motion/sub-19_task-headshake_tracksys-imu_acq-slowmove_motion.tsv	no	IMU file does not match the EEG recording
+Sub19	movement2_speed0	Rest	sub-19/motion/sub-19_task-headshake_tracksys-imu_acq-slowrest_motion.tsv	no	IMU file does not match the EEG recording

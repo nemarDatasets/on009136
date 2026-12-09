@@ -1,0 +1,29 @@
+{
+  "TaskName": "pickup",
+  "TaskDescription": "Picking up: repeatedly picking up an object from the floor, in the way natural to the participant (bending or squatting).",
+  "Instructions": "Each movement block: 30 s standing still (acq-slowrest or acq-fastrest), then 3 min of continuous movement (acq-slowmove or acq-fastmove), then 30 s standing still. Speed was self-paced: participants were asked to make the slow and the fast condition as different as they could. An auditory oddball task ran throughout (clench the right fist after a target tone, the left fist after a standard tone).",
+  "SamplingFrequency": 500,
+  "EEGReference": "A1: left earclip",
+  "EEGGround": "A1 earclip",
+  "EEGPlacementScheme": "10-20",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "CGX amplifier": {
+      "Bandwidth": "0-131 Hz"
+    }
+  },
+  "Manufacturer": "Cognionics (CGX)",
+  "ManufacturersModelName": "CGX Quick-20r",
+  "EEGChannelCount": 20,
+  "MiscChannelCount": 4,
+  "RecordingDuration": 69.534,
+  "RecordingType": "discontinuous",
+  "Source": {
+    "EEGFile": [
+      "sourcedata/sub-01/eeg/Sub01_movement4.xdf"
+    ],
+    "EEGFirstSample": 29642,
+    "EEGLastSample": 66875
+  }
+}

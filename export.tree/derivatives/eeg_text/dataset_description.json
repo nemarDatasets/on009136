@@ -1,0 +1,13 @@
+{
+  "Name": "Raw EEG as tab-separated text",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "make_eeg_text.py"
+    }
+  ],
+  "DatasetLinks": {
+    "raw": "../../"
+  }
+}

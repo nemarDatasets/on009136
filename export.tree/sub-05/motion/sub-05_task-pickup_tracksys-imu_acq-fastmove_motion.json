@@ -1,0 +1,75 @@
+{
+  "TaskName": "pickup",
+  "TrackingSystemName": "rabboni head IMU",
+  "Manufacturer": "Sipp",
+  "ManufacturersModelName": "rabboni six-axis sensor (InvenSense ICM-20689)",
+  "SamplingFrequency": 50,
+  "SamplingFrequencyEffective": 49.647537,
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 184.561,
+  "MotionChannelCount": 7,
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "LATENCYChannelCount": 1,
+  "TrackedPointsCount": 1,
+  "MissingValues": "n/a",
+  "SoftwareFilters": "n/a",
+  "ACCELRange": "+/-2 g",
+  "GYRORange": "+/-1000 deg/s",
+  "GYROScaleNote": "The gyroscope values are about 3.7 to 4.1 times the true angular velocity in deg/s.",
+  "DeviceConfiguration": {
+    "Sub05_movement4_speed1_part1.txt": {
+      "Gyro Cal": "YES",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    },
+    "Sub05_movement4_speed1_part2.txt": {
+      "Gyro Cal": "YES",
+      "Gyro Data": "CAL",
+      "Acc Data": "RAW"
+    }
+  },
+  "Source": {
+    "IMUFile": [
+      "sourcedata/sub-05/motion/Sub05_movement4_speed1_part1.txt",
+      "sourcedata/sub-05/motion/Sub05_movement4_speed1_part2.txt"
+    ],
+    "IMURows": [
+      [
+        "Sub05_movement4_speed1_part1.txt",
+        2380,
+        8573
+      ],
+      [
+        "Sub05_movement4_speed1_part2.txt",
+        392,
+        3360
+      ]
+    ],
+    "EEGFile": [
+      "sourcedata/sub-05/eeg/Sub05_movement4_speed1_part1.xdf",
+      "sourcedata/sub-05/eeg/Sub05_movement4_speed1_part2.xdf"
+    ],
+    "EEGFirstSample": 25556,
+    "EEGLastSample": 34892,
+    "RowNumbers": "1-based indices of the data rows of the IMU file"
+  },
+  "Correction": {
+    "Type": "drift",
+    "ShiftStartSamples": 2,
+    "ShiftEndSamples": -1,
+    "ShiftMinSamples": -1,
+    "ShiftMaxSamples": 2
+  },
+  "Quality": {
+    "RhoWithHeadsetAccelerometer": 0.9956,
+    "IMUUsable": "yes",
+    "MeasuredMovementRate": {
+      "Value": 26.3,
+      "Unit": "pick-ups per minute",
+      "IntensityAccelG": 0.4024
+    },
+    "IMUTiltFromGravityDeg": 0.8548,
+    "GyroClippedSamples": 0
+  }
+}
