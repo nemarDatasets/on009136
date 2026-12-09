@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009136-blue)](https://doi.org/10.82901/nemar.on009136)
+
 # Real-World Multiactivity EEG-IMU Dataset
 
 EEG and head motion recorded from 20 participants during a sitting or standing baseline and six movement tasks (straight walking, curved walking, head shaking, head nodding, picking up an object, and stair climbing and descending), each at a slow and a fast speed, with an auditory oddball task. The EEG comes from a dry-electrode headset with a built-in accelerometer, the head motion from a six-axis IMU.
