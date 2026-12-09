@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Real-World Multiactivity EEG-IMU Dataset for Motion Artifact Removal and Classification Research",
+  "description": "A multiactivity EEG and head-motion dataset recorded from 20 participants during a sitting or standing baseline and six movement tasks (straight walking, curved walking, head shaking, head nodding, picking up an object, and stair climbing and descending), each performed at slow and fast speeds. An auditory oddball task was included. It is intended for research on motion artifact removal and activity classification in real-world EEG.",
+  "methods_description": "EEG was recorded with a dry-electrode headset with a built-in accelerometer, and head motion was recorded with a six-axis IMU. Participants performed a baseline and six movement tasks at two speeds with an auditory oddball task. Data are provided as BIDS EEG (BrainVision) and motion files, with original XDF and IMU text recordings in sourcedata and cleaned EEG in derivatives.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -12,6 +14,34 @@
     "Ying Choon Wu": {},
     "Tzyy-Ping Jung": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "IMU"
+    },
+    {
+      "term": "motion artifact"
+    },
+    {
+      "term": "mobile EEG"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "auditory oddball"
+    },
+    {
+      "term": "activity classification"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009136.v1.0.0",
@@ -30,11 +60,11 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg",
     "motion"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "19.79 GB (3645 files)"
   ],
@@ -49,30 +79,5 @@
     ".xdf",
     ".yml"
   ],
-  "description": "A multimodal dataset of EEG and head motion recorded from 20 participants during a sitting or standing baseline and six real-world movement tasks: straight walking, curved walking, head shaking, head nodding, picking up an object, and stair climbing and descending. Each task was performed at slow and fast speeds during an auditory oddball task. It is intended for research on motion artifact removal and activity classification in mobile EEG.",
-  "methods_description": "EEG was recorded with a dry-electrode headset with a built-in accelerometer, and head motion was recorded with a six-axis IMU. Participants performed a baseline and six movement tasks, each at slow and fast speeds, during an auditory oddball task. Original XDF and IMU text recordings are provided as source data, along with cleaned EEG derivatives.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "IMU"
-    },
-    {
-      "term": "motion artifact removal"
-    },
-    {
-      "term": "mobile EEG"
-    },
-    {
-      "term": "activity classification"
-    },
-    {
-      "term": "auditory oddball"
-    },
-    {
-      "term": "dry electrodes"
-    }
-  ],
-  "source_hash": "8d7b81f9ec1d899afe0ef61afbb7fbf092c0af1d7d7d0fbfd71595085b3eab04"
+  "source_hash": "dde6ce9714ac3f515f0fce874fc20eabbd39f381aacbac84a82d9bab184eeef2"
 }
